@@ -1,1 +1,1 @@
-<place to write about contribution rules>
+place to write about contribution rules
