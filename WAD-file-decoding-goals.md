@@ -21,3 +21,5 @@ WAD file decoding goals:
 - [ ] DMXGUSC
 - [ ] AUDIO
 - [ ] GRAPHIC
+
+Percentage done: 8/18 -> 44%
