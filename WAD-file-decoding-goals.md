@@ -1,8 +1,23 @@
-* PLAYPAL   ☐
-* COLORMAP  ☐
-* ENDOOM    ☐
-* DEMO      ☐
-* MAP
-   * THINGS   
-   * LINEDEFS ☑
-   * SIDEDEFS  ☑
+WAD file decoding goals:
+
+- [ ] PLAYPAL   
+- [ ] COLORMAP
+- [ ] ENDOOM
+- [ ] DEMO
+- [ ] MAP
+   - [x] THINGS   
+   - [x] LINEDEFS
+   - [x] SIDEDEFS
+   - [x] VERTEXES
+   - [x] SEGS
+   - [x] SSECTORS
+   - [x] NODES
+   - [x] SECTORS
+   - [ ] REJECT  
+   - [ ] BLOCKMAP
+- [ ] TEXTURE
+- [ ] PNAMES
+- [ ] GENMIDI
+- [ ] DMXGUSC
+- [ ] AUDIO
+- [ ] GRAPHIC
