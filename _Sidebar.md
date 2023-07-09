@@ -1,7 +1,7 @@
-# My menu
+# menu
 * [Home][home]
 * [Technical documentation][techdocs]
-* [User manual][usermanual]
+* [contributing][contributing]
 
 [home]: https://github.com/wojlin/CumManHunt/wiki
 [techdocs]: https://github.com/wojlin/CumManHunt/wad
