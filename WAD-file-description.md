@@ -1,1 +1,1 @@
-<place to write info about WAD file extension>
+place to write info about WAD file extension
