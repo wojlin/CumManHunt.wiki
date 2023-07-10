@@ -13,7 +13,7 @@ WAD file decoding goals:
    - [x] SSECTORS
    - [x] NODES
    - [x] SECTORS
-   - [ ] REJECT  
+   - [x] REJECT  
    - [ ] BLOCKMAP
 - [ ] TEXTURE
 - [ ] PNAMES
