@@ -4,7 +4,7 @@ WAD file decoding goals:
 - [ ] COLORMAP
 - [ ] ENDOOM
 - [ ] DEMO
-- [ ] MAP
+- [x] MAP
    - [x] THINGS   
    - [x] LINEDEFS
    - [x] SIDEDEFS
@@ -14,7 +14,7 @@ WAD file decoding goals:
    - [x] NODES
    - [x] SECTORS
    - [x] REJECT  
-   - [ ] BLOCKMAP
+   - [x] BLOCKMAP
 - [ ] TEXTURE
 - [ ] PNAMES
 - [ ] GENMIDI
@@ -22,5 +22,5 @@ WAD file decoding goals:
 - [ ] AUDIO
 - [ ] GRAPHIC
 
-golas done: 9/18
-Percentage done: 50%
+golas done: 10/18
+Percentage done: 55%
