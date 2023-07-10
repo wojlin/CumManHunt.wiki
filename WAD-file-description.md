@@ -1,4 +1,4 @@
-> text is copied from [doom wiki][https://doomwiki.org/wiki/WAD]
+> text is copied from [doom wiki](https://doomwiki.org/wiki/WAD)
 
 <p><b>WAD</b> (which, according to the <a href="https://doomwiki.org/wiki/Doom_Bible" title="Doom Bible">Doom Bible</a>, is an acronym for "Where's All the Data?"<sup id="cite_ref-1" class="reference"><a href="https://doomwiki.org/wiki/WAD#cite_note-1">[1]</a></sup>) is the file format used by <a href="https://doomwiki.org/wiki/Doom" title="Doom">Doom</a> and all <a href="https://doomwiki.org/wiki/Doom_engine" title="Doom engine">Doom-engine-based</a> games for storing data. A WAD file consists of a header, a directory, and the data <a href="https://doomwiki.org/wiki/Lump" title="Lump">lumps</a> that make up the resources stored within the file. A WAD file can be of two types:
 </p>
