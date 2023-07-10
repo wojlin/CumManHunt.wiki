@@ -22,5 +22,5 @@ WAD file decoding goals:
 - [ ] AUDIO
 - [ ] GRAPHIC
 
-golas done: 8/18
-Percentage done: 44%
+golas done: 9/18
+Percentage done: 50%
