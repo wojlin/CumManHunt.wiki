@@ -1,6 +1,6 @@
 WAD file decoding goals:
 
-- [ ] PLAYPAL   
+- [x] PLAYPAL   
 - [ ] COLORMAP
 - [ ] ENDOOM
 - [ ] DEMO
