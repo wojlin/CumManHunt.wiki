@@ -2,7 +2,7 @@ WAD file decoding goals:
 
 - [x] PLAYPAL   
 - [x] COLORMAP
-- [ ] ENDOOM
+- [x] ENDOOM
 - [ ] DEMO
 - [x] MAP
    - [x] THINGS   
@@ -22,5 +22,5 @@ WAD file decoding goals:
 - [ ] AUDIO
 - [ ] GRAPHIC (partialy done)
 
-golas done: 12.5/18<br>
-Percentage done: 69%
+golas done: 13.5/18<br>
+Percentage done: 75%
