@@ -1,7 +1,7 @@
 Welcome to the CumManHunt wiki!
 
-dupa
+# dupa
 
-dupa 1
+## dupa 1
 
-dupa2
+### dupa2
