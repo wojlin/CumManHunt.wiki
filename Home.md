@@ -12,4 +12,4 @@ nienawidzę antychrysta
 **nienawidzę antychrysta**  
 *nienawidzę antychrysta*  
 ~~nienawidzę antychrysta~~   
-nienawidzę antychrysta  
+> nienawidzę antychrysta  
