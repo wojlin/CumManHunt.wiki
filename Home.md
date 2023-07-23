@@ -39,4 +39,5 @@ collor: #fffff
      - Second nested list item
 
 
+- [x] nasrać se do ryja
 - [ ] zabić antychrysta
