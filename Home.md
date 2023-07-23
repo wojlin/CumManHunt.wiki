@@ -41,3 +41,5 @@ collor: #fffff
 
 - [x] nasrać se do ryja
 - [ ] zabić antychrysta
+
+@wojlin
