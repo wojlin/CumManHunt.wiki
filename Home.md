@@ -10,6 +10,6 @@ dupa 3
 
 nienawidzę antychrysta  
 **nienawidzę antychrysta**  
-nienawidzę antychrysta  
+* *nienawidzę antychrysta* *  
 nienawidzę antychrysta   
 nienawidzę antychrysta  
