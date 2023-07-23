@@ -1,5 +1,7 @@
 Welcome to the CumManHunt wiki!
 
+***
+
 # dupa
 
 ## dupa 1
@@ -84,3 +86,9 @@ Markdown | Less | Pretty
 |    |    |   |   |   |  
 
 [!tu to robisz bez pierdolenia](https://tablesgenerator.com/markdown_tables)
+
+
+
+
+***
+cos
