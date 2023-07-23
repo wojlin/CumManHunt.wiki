@@ -19,5 +19,5 @@ git status
 git fetch --all
 ```
 
-collor: `#fffff`
+collor: '#fffff'
 
