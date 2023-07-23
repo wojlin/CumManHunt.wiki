@@ -53,6 +53,6 @@ collor: #fffff
 <br> 
 
 
-<br>
 <a name="myfootnote1">1</a>: Footnote content goes here  
+<br>
 <sup>[1](#myfootnote1)</sup>
