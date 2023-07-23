@@ -48,5 +48,4 @@ collor: #fffff
 > :warning:
  :sunglasses:
 :fire:
-> This is a warning
 [emotki wszystkie](https://gist.github.com/rxaviers/7360908)
