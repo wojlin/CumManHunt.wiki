@@ -39,4 +39,4 @@ collor: #fffff
      - Second nested list item
 
 
-- [x] zabić antychrysta
+- [ ] zabić antychrysta
