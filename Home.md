@@ -55,4 +55,6 @@ collor: #fffff
 
  Footnote content goes here  
 <br>
-<sup>[1](#myfootnote1)</sup>
+<sup>[1](#myfootnote1)</sup>  
+
+<!-- ciebie pojebało daunuie -->
