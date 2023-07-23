@@ -21,4 +21,4 @@ git fetch --all
 
 collor: #fffff
 
-[
+[śmieszny filmik hehe](https://www.youtube.com/watch?v=WAua_gvEF0I)
