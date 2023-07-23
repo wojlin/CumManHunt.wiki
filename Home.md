@@ -46,6 +46,6 @@ collor: #fffff
 > This is a note
 
 > :warning:
- :sunglasses
-:fire
+ :sunglasses:
+:fire:
 > This is a warning
