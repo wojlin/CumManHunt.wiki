@@ -1,5 +1,5 @@
 Welcome to the CumManHunt wiki!
-
+<a name="myfootnote1">1</a>: Footnote content goes here  
 # dupa
 
 ## dupa 1
@@ -51,6 +51,6 @@ collor: #fffff
 [emotki wszystkie](https://gist.github.com/rxaviers/7360908) 
 <br> 
 
-<a name="myfootnote1">1</a>: Footnote content goes here  
+
 <br>
 <sup>[1](#myfootnote1)</sup>
