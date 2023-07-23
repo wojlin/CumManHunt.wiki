@@ -51,6 +51,6 @@ collor: #fffff
 [emotki wszystkie](https://gist.github.com/rxaviers/7360908) 
 <br> 
 
-Here is a simple footnote[^1]. With some additional text after it.
+Here is a simple footnote[^A]. With some additional text after it.
 
-[^1]: My reference.
+[^A]: My reference.
