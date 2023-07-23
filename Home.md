@@ -48,7 +48,8 @@ collor: #fffff
 > :warning:
  :sunglasses:
 :fire:
-[emotki wszystkie](https://gist.github.com/rxaviers/7360908)  
+[emotki wszystkie](https://gist.github.com/rxaviers/7360908) 
+<br> 
 
 
 Here is a simple footnote[^1].
