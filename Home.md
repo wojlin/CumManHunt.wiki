@@ -4,7 +4,7 @@ Welcome to the CumManHunt wiki!
 
 ## dupa 1
 
-### dupa2  
+<a name="myfootnote1">1</a>: ### dupa2  
 
 
 dupa 3
@@ -53,6 +53,6 @@ collor: #fffff
 <br> 
 
 
-<a name="myfootnote1">1</a>: Footnote content goes here  
+ Footnote content goes here  
 <br>
 <sup>[1](#myfootnote1)</sup>
