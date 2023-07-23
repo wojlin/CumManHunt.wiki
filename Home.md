@@ -28,3 +28,7 @@ collor: #fffff
 - opcja 1  
 + opcja 2  
 * opcja 3 
+
+1. opcja  
+1. opcja  
+1. opcja  
