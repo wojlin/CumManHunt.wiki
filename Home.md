@@ -1,10 +1,11 @@
 Welcome to the CumManHunt wiki!
-<a name="myfootnote1">1</a>: Footnote content goes here  
+
 # dupa
 
 ## dupa 1
 
-### dupa2
+### dupa2  
+<a name="myfootnote1">1</a>: Footnote content goes here  
 
 dupa 3
 
