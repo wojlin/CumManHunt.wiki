@@ -42,8 +42,8 @@ collor: #fffff
 - [x] nasrać se do ryja
 - [ ] zabić antychrysta
 
-> Note
+> **Note**
 > This is a note
 
-> Warning
+> **Warning**
 > This is a warning
