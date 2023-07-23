@@ -4,7 +4,7 @@ Welcome to the CumManHunt wiki!
 
 ## dupa 1
 
-<a name="myfootnote1">1</a>: ### dupa2  
+### <a name="myfootnote1">1</a>:  dupa2  
 
 
 dupa 3
