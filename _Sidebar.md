@@ -5,7 +5,8 @@
    * [WAD goals][wad-goals]
 * [contributing][contributing]
 * [md][md-tutorial]  
-* [chujostwo][chujostwo]
+* gówno:  
+   * [chujostwo][chujostwo]
 
 [home]: https://github.com/wojlin/CumManHunt/wiki
 [contributing]: https://github.com/wojlin/CumManHunt/wiki/Contribution
