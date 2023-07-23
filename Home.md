@@ -13,3 +13,9 @@ nienawidzę antychrysta
 *nienawidzę antychrysta*  
 ~~nienawidzę antychrysta~~   
 > nienawidzę antychrysta  
+
+```
+git status
+git fetch --all
+```
+
