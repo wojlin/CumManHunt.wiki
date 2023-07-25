@@ -16,11 +16,11 @@ WAD file decoding goals:
    - [x] REJECT  
    - [x] BLOCKMAP
 - [ ] TEXTURE 
-- [ ] PNAMES
-- [ ] GENMIDI
-- [ ] DMXGUSC
-- [ ] AUDIO
-- [ ] GRAPHIC (partialy done)
+- [x] PNAMES
+- [x] GENMIDI
+- [ ] DMXGUSC (partialy done)
+- [ ] AUDIO 
+- [x] GRAPHICS
 
-goals done: 13.5/18<br>
-Percentage done: 75%
+goals done: 16.5/20<br>
+Percentage done: 82%
