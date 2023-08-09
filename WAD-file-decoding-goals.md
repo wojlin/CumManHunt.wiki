@@ -19,7 +19,7 @@
 - [x] PNAMES
 - [x] GENMIDI
 - [x] DMXGUSC 
-- [ ] AUDIO (partialy done)
+- [ ] AUDIO _(2/3 audio formats succesfully decoded. only **.mus** to **.mid** conversion left)_
 - [x] GRAPHICS
 
 > **goals done:** _19/20_<br>
