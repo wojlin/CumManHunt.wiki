@@ -3,7 +3,7 @@ WAD file decoding goals:
 - [x] PLAYPAL   
 - [x] COLORMAP
 - [x] ENDOOM
-- [ ] DEMO
+- [ ] DEMO (partialy done)
 - [x] MAP
    - [x] THINGS   
    - [x] LINEDEFS
@@ -15,12 +15,12 @@ WAD file decoding goals:
    - [x] SECTORS
    - [x] REJECT  
    - [x] BLOCKMAP
-- [ ] TEXTUREX 
+- [x] TEXTUREX 
 - [x] PNAMES
 - [x] GENMIDI
 - [x] DMXGUSC 
 - [ ] AUDIO (partialy done)
 - [x] GRAPHICS
 
-goals done: 17.5/20<br>
-Percentage done: 87.5%
+goals done: 19/20<br>
+Percentage done: 95%
