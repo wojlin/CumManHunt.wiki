@@ -1,4 +1,4 @@
-WAD file decoding goals:
+## WAD file decoding goals:
 
 - [x] PLAYPAL   
 - [x] COLORMAP
@@ -24,3 +24,11 @@ WAD file decoding goals:
 
 goals done: 19/20<br>
 Percentage done: 95%
+
+## WAD file refactoring:
+
+- [ ] NOT DONE YET (N/A)
+
+## WAD file test coverage:
+
+- [ ] NOT DONE YET (N/A)
