@@ -1,4 +1,4 @@
-## WAD file decoding goals:
+## WAD file lumps decoding:
 
 - [x] PLAYPAL   
 - [x] COLORMAP
@@ -22,8 +22,8 @@
 - [ ] AUDIO (partialy done)
 - [x] GRAPHICS
 
-goals done: 19/20<br>
-Percentage done: 95%
+> **goals done:** _19/20_<br>
+> **Percentage done:** _95%_
 
 ## WAD file refactoring:
 
