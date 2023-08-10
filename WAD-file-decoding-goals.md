@@ -3,7 +3,7 @@
 - [x] PLAYPAL   
 - [x] COLORMAP
 - [x] ENDOOM
-- [ ] DEMO (partialy done)
+- [x] DEMO
 - [x] MAP
    - [x] THINGS   
    - [x] LINEDEFS
@@ -22,8 +22,8 @@
 - [ ] AUDIO _(2/3 audio formats succesfully decoded. only **.mus** to **.mid** conversion left)_
 - [x] GRAPHICS
 
-> **goals done:** _19/20_<br>
-> **Percentage done:** _95%_
+> **goals done:** _19.66/20_<br>
+> **Percentage done:** _98.3%_
 
 ## WAD file refactoring:
 
