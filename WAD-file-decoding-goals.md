@@ -25,6 +25,10 @@
 > **goals done:** _19.66/20_<br>
 > **Percentage done:** _98.3%_
 
+## WAD file pwad support:
+
+- [ ] (in progress)
+
 ## WAD file refactoring:
 
 - [ ] NOT DONE YET (N/A)
