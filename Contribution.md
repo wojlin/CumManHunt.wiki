@@ -10,4 +10,7 @@
   `git add .`<br>
 
 ### code rules:
+* it's strongly recommended to use vs code in this project
+> vs code can be downloaded here: https://code.visualstudio.com/download
 * use doxygen strings to describe what your function or class does
+> doxygen addon for vs code can be downloaded here: https://marketplace.visualstudio.com/items?itemName=cschlosser.doxdocgen
