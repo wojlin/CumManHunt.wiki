@@ -1,4 +1,4 @@
-## WAD file lumps decoding:
+### WAD file lumps decoding:
 
 - [x] PLAYPAL   
 - [x] COLORMAP
@@ -25,14 +25,14 @@
 > **goals done:** _19.66/20_<br>
 > **Percentage done:** _98.3%_
 
-## WAD file pwad support:
+### WAD file pwad support:
 
-- [ ] (in progress)
+- [x] full pwad support
 
-## WAD file refactoring:
+### WAD file refactoring:
 
 - [ ] NOT DONE YET (N/A)
 
-## WAD file test coverage:
+### WAD file test coverage:
 
 - [ ] NOT DONE YET (N/A)
