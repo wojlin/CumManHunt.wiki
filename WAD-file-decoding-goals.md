@@ -31,8 +31,8 @@
 
 ### WAD file refactoring:
 
-- [ ] NOT DONE YET (N/A)
+- [x] wad code refactored
 
 ### WAD file test coverage:
 
-- [ ] NOT DONE YET (N/A)
+- [ ] in progress...
