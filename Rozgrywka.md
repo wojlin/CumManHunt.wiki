@@ -6,9 +6,21 @@ spis informacji na temat szczegółów rozgrywki
  
 ## klasy bohaterów:
 
+### Wyjaśnienie
+jednym z filarów rozgrywki projektu cumman hunt jest system grywalnych bohaterów, w którym założeniem jest to że nakładając ten system na rozgrywkę typu "bullet ballet" klasycznych strzelanek nadajemy jej głębi i zmieniamy sposób w jaki gracz musi podchodzić do klasycznej rozgrywki. bohaterowie są w pewnym sensie rozszerzeniem dzierżonego arsenału, który w tego typu grze powinien być zaprojektowany jako jedno z wielu narzędzi którymi gracz musi żonglować aby wyjść zwycięsko z sytuacji. ponieważ bohaterów (a co za tym idzie stylów rozgrywki, jeśli mają być oni unikalni i różnorodni) w tej grze będzie wystarczająco dużo żeby powodowało to w dłuższej perspektywie problem balansu i spójności projektowej każda postać więc jest przypisana do którejś z trzech klas, a bohaterowie i ich umiejętności są przede wszystkim zaprojektowani tak aby postać spełniała założenia przypisanej sobie klasy. design walki zakłada że gracz przez większość czasu posiada w puli grywalnych postaci na mapie co najmniej jednego przedstawiciela każdej klasy, gdyż walka będzie projektowana pod dostosowywanie się do każdego momentu na polu bitwy poprzez żonglowanie swoim arsenałem (w tym bohaterami) tak aby wyjść zwycięsko z napotkanej sytuacji
+
 ### Natarcie
+bohaterowie natarcia mają rozgrywkę najbardziej zbliżoną do podstaw założeń gatunkowych boomer shootera. nie są wytrzymali ale mają wysoką mobilność i obrażenia. bohater natarcia jest głównym narzędziem mordu swojej drużyny i jego zadaniem jest zlikwidowanie wrogów przy pomocy różnorodnego arsenału.
+bohater z tej roli powinien posiadać wszelkie umiejętności ofensywne (bomby, ogień, twoja stara) lub inne je komplementujące aby szybko i najlepiej widowiskowo oczyścić mapę z wrogów
+
+
 ### Wsparcie 
+w cumman hunt wsparcie nie funkcjonuje na tych samych założeniach co w innych grach z systemem klas. tj. stanie z tyłu i bycie botem utrzymującym drużyne przy życiu żeby nie rozleciała się kiedy, w przeciwieństwie do ciebie (zjebie) dobrze się bawią. oczywiście mogą oni posiadać umiejętności leczące, natomiast ich główną rolą jest nadanie starciu głebi taktycznej. jako wsparcie gracz ma za zadanie zwiększyć swój potencjał bojowy poprzez nadawanie przeciwnikom, sojusznikom i sobie różnorodnych efektów. 
+bohater tej roli powinien posiadać wszelkiej maści umiejętności nadawania negatywnych i negatywnych efektów, budowania struktur i rozszerzania umiejętności zawartych w arsenale o nowe zastosowania 
+
 ### Tank
+postaci z tej kategorii są postawieniem na głowie idei armaty ze szkła. są wytrzymalsze niż reszta bohaterów. ich umiejętności skupiają się na tworzeniu okazji pozycyjnych i rozbijaniu zagęszczonych grup wrogów. idea jest taka że grając tankiem nie musisz się martwic o zmianę swojej pozycji i bycie w ciągłym ruchu, bo to tanki odpowiedzialne są za stworzenie tej pozycji łamiąc pozycje wroga i absorbując obrażenia.
+Bohaterowie projektowani pod te kategorie powinni skupiać się na umiejętnościach ochronnych oraz umiejętnościach kontroli tłumu. jako tank pierwszy wychodzisz do przeciwnika, prowadzisz atak i inicjujesz walkę.
 
 # Postacie:
 
@@ -80,9 +92,10 @@ Otwarte koncepty do rozważenia i dalszego rozbudowania
 
 # do zrobienia z tą stroną
 
-- [ ] scharakteryzować klasy postaci
+- [x] scharakteryzować klasy postaci
 - [ ] opisać rozgrywkę tych bohaterów którzy mają ją najlepiej opracowaną 
 - [ ] 
 - [ ]
 - [ ]
-- [ ]
+- [ ] podszlifować każdą rzecz wymienioną wyżej dla większej użytecznośći
+- [ ] jak już to zrobisz to zrób to po angielsku xD
